@@ -1,0 +1,13 @@
+[package]
+name = "transcribe-cpp"
+version = "0.4.1"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Pure-Rust stub for transcribe-cpp used by remote-only Dictator builds"
+
+[dependencies]
+thiserror = "2"
+
+[lints]
+workspace = true

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Dictator
+Comment=Fast remote-only voice dictation
+Exec=dictator
+Icon=io.github.dictator.desktop
+Terminal=false
+Categories=Utility;AudioVideo;
+StartupNotify=false
+StartupWMClass=io.github.dictator.desktop
